@@ -142,7 +142,7 @@ WORLDS: list[World] = [
     # cannot be mixed by accident.
     World(
         arch="vita_softfp",
-        core="sdk-vita_softfp-snapshot-20261220.1025.1",
+        core="sdk-vita_softfp-snapshot-20261225.1039.1",
         repository="vita_softfp",
         triple="arm-vita-eabi",
         description="softfp float ABI, for ports that link Android .so files",
